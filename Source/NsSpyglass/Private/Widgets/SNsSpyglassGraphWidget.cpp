@@ -252,7 +252,7 @@ int32 SNsSpyglassGraphWidget::OnPaint(const FPaintArgs& Args, const FGeometry& A
     Highlight.Append(Upstream);
 
     // Draw edges with arrowheads pointing to dependencies. Node and text sizes
-    // should follow the current zoom factor so zooming in enlarges them.
+    // should follow the current zoom factor so zooming in enlarges them
     const float ZoomScale = ZoomAmount;
     for (int32 i = 0; i < Nodes.Num(); ++i)
     {

@@ -6,7 +6,7 @@
 
 /**
  * Settings that control the force directed layout.
- * Values are persisted per user so tweaks are restored across editor sessions.
+ * Values are persisted per user so tweaks are restored across editor sessions
  */
 UCLASS(Config=EditorPerProjectUserSettings)
 class UNsSpyglassSettings : public UDeveloperSettings
@@ -29,11 +29,11 @@ protected:
 // Variables
 public:
 
-    /** Strength of the repulsion force between nodes. */
+    /** Strength of the repulsion force between nodes */
     UPROPERTY(EditAnywhere, Config, Category="Layout")
     float Repulsion;
 
-    /** Strength of the force pulling nodes toward the center. */
+    /** Strength of the force pulling nodes toward the center */
     UPROPERTY(EditAnywhere, Config, Category="Layout")
     float CenterForce;
 

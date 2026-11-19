@@ -14,7 +14,7 @@
 // Identifier for the plugin's main tab
 static const FName SpyglassTabName("SpyglassTab");
 
-/** Register the plugin tab and add the menu entry. */
+/** Register the plugin tab and add the menu entry */
 void FNsSpyglassModule::StartupModule()
 {
     FGlobalTabmanager::Get()->RegisterNomadTabSpawner(SpyglassTabName,
@@ -37,21 +37,21 @@ void FNsSpyglassModule::StartupModule()
     }));
 }
 
-/** Cleanup registered UI on shutdown. */
+/** Cleanup registered UI on shutdown */
 void FNsSpyglassModule::ShutdownModule()
 {
     UToolMenus::UnregisterOwner(this);
     FGlobalTabmanager::Get()->UnregisterNomadTabSpawner(SpyglassTabName);
 }
 
-/** Create the main plugin tab with the graph widget and parameter controls. */
+/** Create the main plugin tab with the graph widget and parameter controls */
 TSharedRef<SDockTab> FNsSpyglassModule::OnSpawnPluginTab(const FSpawnTabArgs& Args)
 {
     TSharedPtr<SNsSpyglassGraphWidget> GraphWidget;
     TSharedPtr<SPluginInfoWidget> InfoWidget;
 
     // Spin boxes that expose the runtime settings. The widgets are stored so
-    // their values can be updated when Zen mode toggles.
+    // their values can be updated when Zen mode toggles
     TSharedPtr<SSpinBox<float>> RepulsionSpinBox;
     TSharedPtr<SSpinBox<float>> CenterForceSpinBox;
     TSharedPtr<SSpinBox<float>> AttractionSpinBox;
